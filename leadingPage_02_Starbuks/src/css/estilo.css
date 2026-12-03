@@ -257,6 +257,20 @@ a.btn{
 
         .product-content {
             margin-top: -70px;
+
+            h3 {
+                color: var(--color-neutral-0);
+                font-size: 1.8rem;
+                display: flex;
+                align-items: center;
+                flex-direction: column;
+
+
+                span {
+                    color: var(--color-secondary-1);
+                    font-size: 1.2rem;
+                }
+            }
         }
 
     }
@@ -276,6 +290,20 @@ a.btn{
             display: flex;
             justify-content: center;
             flex-wrap: wrap;
+            gap: 24px;
+        }
+    }
+
+    #products {
+        min-height: 100vh;
+        gap: 8rem;
+
+
+
+        .products-cards {
+            flex-direction: row;
+            flex-wrap: wrap;
+            justify-content: center;
             gap: 24px;
         }
     }
