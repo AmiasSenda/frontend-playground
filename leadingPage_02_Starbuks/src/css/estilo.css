@@ -301,10 +301,18 @@ a.btn{
 
 
         .products-cards {
+            display: flex;
             flex-direction: row;
             flex-wrap: wrap;
             justify-content: center;
             gap: 24px;
+
+
+            .product-card {
+                img {
+                    width: 250px;
+                }
+            }
         }
     }
 }
