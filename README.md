@@ -7,4 +7,5 @@ Projecto 01 - LeadingPage_01 já está completo e na verdade tem um repositório
 
 Projecto 02 - LeadingPage_01 StackBucks - Início: 27/11/2026 - Terminei: 3/12/2026
 
-Projecto 03 -Relógio Digital Simple - Início e término - 4/12/2026
+Projecto 03 - Relógio Digital Simple - Início e término - 04/12/2026
+Projecto 04 - Formulário de registo simples - Início e término -04/12/2026 
