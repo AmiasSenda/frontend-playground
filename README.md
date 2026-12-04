@@ -1,7 +1,10 @@
 # frontend-playground
 Neste Repositório o foco é apresentar os projectos que faço constantemente para aperfeiçoar os meus conhecimentos com o Front-End
 
-Projecto - LeadingPage_01 já está completo e na verdade tem um repositório dele aqui separado, mas para melhor organização para quem virá ver os projectos, então, fique Aqui mesmo também...
+PROJECTOS SIMPLES
 
+Projecto 01 - LeadingPage_01 já está completo e na verdade tem um repositório dele aqui separado, mas para melhor organização para quem virá ver os projectos, então, fique Aqui mesmo também...
 
-Agora  o projecto de LeadingPage StackBucks - Início: 27/11/2026 - Terminei: 3/12/2026
+Projecto 02 - LeadingPage_01 StackBucks - Início: 27/11/2026 - Terminei: 3/12/2026
+
+Projecto 03 -Relógio Digital Simple - Início e término - 4/12/2026
