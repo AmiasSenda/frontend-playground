@@ -212,7 +212,11 @@ header .navbar {
     height: 400px;
     object-fit: cover;
     border-radius: var(--border-radius-circle);
+    transition: transform 0.4s ease;
 
+}
+.about-section .about-image-wrapper .about-image:hover {
+    transform: scale(1.1);
 }
 
 .about-section .about-details .section-title {
@@ -246,6 +250,62 @@ header .navbar {
     color: var(--secondary-color);
 }
 
+/* Section | Our Menu */
+
+.menu-section {
+    color: var(--white-color);
+    background: var(--dark-color);
+    padding: 50px 0 100px;
+}
+
+.menu-section .menu-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 110px;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.menu-section .menu-list .menu-item {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    justify-content: space-between;
+    width: calc(100% / 3 - 110px);
+}
+.menu-section .menu-list .menu-item .menu-image {
+    max-width: 83%;
+    aspect-ratio: 1;
+    margin-bottom: 15px;
+    object-fit: contain;
+    transition: transform 0.5s ease;
+}
+.menu-section .menu-list .menu-item .menu-image:hover {
+    transform: scale(1.1) rotate(2deg);
+}
+
+.menu-section .menu-list .menu-item .menu-image .name { 
+    margin: 12px 0;
+    font-size: var(--font-size-l);
+    font-weight: var(--font-weight-semibold);
+
+}
+.menu-section .menu-list .menu-item .menu-image .text { 
+    font-size: var(--font-size-m);
+}
+
+/* Responsive media query code for max width 1024px */
+@media(max-width: 1024px) {
+    .menu-section .menu-list {
+        gap: 60px;
+    }
+
+    .menu-section .menu-list .menu-item {
+        width: calc(100% / 3 - 60px);
+    }
+
+}
 /* Responsive media query code for max width 900px */
 
 @media(max-width: 900px) {
@@ -339,5 +399,29 @@ header .navbar {
         max-width: 250px;
         aspect-ratio: 1;
     }
+
+     .menu-section .menu-list {
+        gap: 30px;
+    }
+
+    .menu-section .menu-list .menu-item {
+        width: calc(100% / 2 - 30px);
+    }
     
+    .menu-section .menu-list .menu-item .menu-image {
+        max-width: 200px;
+    }
+}
+
+/* Responsive media query code for max width 640px */
+@media(max-width: 640px) {
+
+    .menu-section .menu-list {
+        gap: 60px;
+    }
+
+    .menu-section .menu-list .menu-item {
+       width: 100%;
+    }
+
 }
